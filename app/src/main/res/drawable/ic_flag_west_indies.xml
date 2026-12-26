@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="90dp"
+    android:height="60dp"
+    android:viewportWidth="90"
+    android:viewportHeight="60">
+
+    <!-- Iconic Cricket West Indies maroon flag background -->
+    <path
+        android:fillColor="#7B002C"
+        android:pathData="M0,0 L90,0 L90,60 L0,60 Z" />
+
+    <!-- Subtle gold horizontal border accent stripes top & bottom -->
+    <path
+        android:fillColor="#E9B949"
+        android:pathData="M0,0 L90,0 L90,3 L0,3 Z" />
+    <path
+        android:fillColor="#E9B949"
+        android:pathData="M0,57 L90,57 L90,60 L0,60 Z" />
+
+    <!-- Central golden circular emblem ring -->
+    <path
+        android:fillColor="#F4C44E"
+        android:pathData="M45,8 A22,22 0 1,1 44.99,8 Z" />
+
+    <!-- Inner sunset sky disc -->
+    <path
+        android:fillColor="#FCE38A"
+        android:pathData="M45,10.5 A19.5,19.5 0 1,1 44.99,10.5 Z" />
+
+    <!-- Warm golden sun behind the palm -->
+    <path
+        android:fillColor="#F09D2B"
+        android:pathData="M53,15 A5.5,5.5 0 1,1 52.99,15 Z" />
+
+    <!-- Turquoise Caribbean sea (lower half of inner emblem) -->
+    <path
+        android:fillColor="#008C9E"
+        android:pathData="M26.2,35.5 Q35.5,33 45,35.5 Q54.5,38 63.8,35.5 A19.5,19.5 0 0,1 26.2,35.5 Z" />
+
+    <!-- White wave highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,41.5 Q38,39.8 45,41.5 Q52,43.2 59,41.5 L59,42.7 Q52,44.4 45,42.7 Q38,41 31,42.7 Z" />
+
+    <!-- Golden sandy island shore -->
+    <path
+        android:fillColor="#D99B38"
+        android:pathData="M30,36.5 Q45,30.5 60,36.5 Q45,38.5 30,36.5 Z" />
+
+    <!-- Cricket stumps on the island (3 white stumps + bails) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,25 L48.6,25 L48.6,35.5 L47,35.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.2,25 L51.8,25 L51.8,35.5 L50.2,35.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53.4,25 L55,25 L55,35.5 L53.4,35.5 Z" />
+    <!-- Bails -->
+    <path
+        android:fillColor="#7B002C"
+        android:pathData="M46.6,23.8 L55.4,23.8 L55.4,25.2 L46.6,25.2 Z" />
+
+    <!-- Iconic leaning Caribbean palm tree trunk -->
+    <path
+        android:fillColor="#5C1324"
+        android:pathData="M38.5,35.5 Q39.5,27 42.5,20.5 L44.3,21.2 Q41.8,27.5 41.2,35.5 Z" />
+
+    <!-- Palm tree fronds -->
+    <path
+        android:fillColor="#166534"
+        android:pathData="M43,20.5 Q36,16 31.5,20.5 Q36.5,19.2 42.5,21.5 Z" />
+    <path
+        android:fillColor="#166534"
+        android:pathData="M43,20.5 Q37.5,12.5 33,14.5 Q38.2,16.2 42.8,20.8 Z" />
+    <path
+        android:fillColor="#166534"
+        android:pathData="M43.2,20.5 Q45,12 51,14 Q46.5,16.2 43.8,20.8 Z" />
+    <path
+        android:fillColor="#166534"
+        android:pathData="M43.5,20.8 Q49.5,17 53,21.5 Q48.2,19.8 43.5,21.8 Z" />
+    <path
+        android:fillColor="#166534"
+        android:pathData="M42.8,21.2 Q36.5,21.5 34.5,26.2 Q38.5,23.2 42.8,22.2 Z" />
+</vector>

@@ -1,0 +1,8 @@
+{
+  "name": "Lanka Score",
+  "description": "Live Sri Lanka cricket scoreboard with real-time match updates, full scorecards, upcoming fixtures, recent results, and tour schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,161 @@
+<resources>
+    <string name="app_name">Lanka Score</string>
+
+    <!-- Navigation -->
+    <string name="nav_scoreboard">Scoreboard</string>
+    <string name="nav_fixtures">Fixtures</string>
+    <string name="nav_squads">Squads</string>
+    <string name="nav_rankings">Rankings</string>
+    <string name="nav_series">Series</string>
+
+    <!-- Header & Actions -->
+    <string name="hero_badge_slc">SRI LANKA CRICKET</string>
+    <string name="hero_title">Match Center</string>
+    <string name="hero_subtitle">Live scores, fixtures &amp; full scorecards</string>
+    <string name="cd_refresh_matches">Refresh live matches</string>
+    <string name="cd_open_settings">Open app settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_pin_match">Pin match</string>
+    <string name="cd_unpin_match">Unpin match</string>
+    <string name="cd_stadium_hero">Sri Lanka coastal cricket stadium under floodlights</string>
+    <string name="cd_empty_pitch">Cricket stumps and ball on pitch</string>
+    <string name="cd_team_logo">%1$s crest</string>
+
+    <!-- Filters & Toggles -->
+    <string name="scope_sri_lanka">Sri Lanka</string>
+    <string name="scope_all_cricket">All Nations</string>
+    <string name="filter_all">All</string>
+    <string name="filter_t20">T20</string>
+    <string name="filter_odi">ODI</string>
+    <string name="filter_test">Test</string>
+    <string name="filter_live_only">Live Only</string>
+
+    <!-- Match Status & Sections -->
+    <string name="status_live">LIVE</string>
+    <string name="status_upcoming">UPCOMING</string>
+    <string name="status_result">RESULT</string>
+    <string name="section_pinned">Pinned Matches</string>
+    <string name="section_live_now">Live Now</string>
+    <string name="section_recent_results">Recent Results</string>
+    <string name="section_upcoming_matches">Upcoming Fixtures</string>
+    <string name="section_all_matches">All Matches</string>
+    <string name="last_updated_format">Updated %1$s</string>
+    <string name="auto_refresh_active">Auto-refresh: %1$ds</string>
+    <string name="feed_mode_cricapi">CricketData Live API</string>
+    <string name="feed_mode_public">Public Live Feed</string>
+    <string name="feed_mode_cached">Offline Cache</string>
+
+    <!-- Schedule Tabs -->
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_results">Results</string>
+    <string name="win_rate_label">WIN RATE</string>
+    <string name="pre_match_win_rate_label">PRE-MATCH WIN RATE</string>
+
+    <!-- Series Screen -->
+    <string name="series_title">International Tours &amp; Series</string>
+    <string name="series_subtitle">Sri Lanka bilateral tours &amp; ICC tournaments</string>
+    <string name="series_matches_count">%1$d matches</string>
+    <string name="series_empty_title">No Sri Lanka Series Loaded</string>
+    <string name="series_empty_body">Connect a free CricketData.org API key in the AI Studio Secrets panel (CRICAPI_KEY) to load the full Sri Lanka tour calendar and upcoming series schedules.</string>
+
+    <!-- Empty & Error States -->
+    <string name="empty_sl_live_title">No Sri Lanka Match Live Right Now</string>
+    <string name="empty_sl_live_body">There are no active Sri Lanka fixtures in the current live window. Pull to refresh, switch to All Nations to see ongoing international matches, or add CRICAPI_KEY in AI Studio Secrets for complete fixtures and scorecards.</string>
+    <string name="empty_fixtures_title">No Fixtures Available</string>
+    <string name="empty_fixtures_body">Upcoming Sri Lanka fixtures and historical results will appear here once synced with the live schedule feed.</string>
+    <string name="action_refresh_now">Refresh Now</string>
+    <string name="action_view_all_cricket">View All Nations</string>
+    <string name="action_clear_filters">Clear Filters</string>
+    <string name="error_banner_prefix">Feed sync issue:</string>
+    <string name="keyless_notice_title">Running in Keyless Live Mode</string>
+    <string name="keyless_notice_body">Showing real-time public live scores. For complete Sri Lanka schedules, series calendars, and full player scorecards, add a free CRICAPI_KEY from cricketdata.org in the AI Studio Secrets panel.</string>
+
+    <!-- Match Detail -->
+    <string name="detail_title">Match Scorecard</string>
+    <string name="detail_tab_scorecard">Scorecard</string>
+    <string name="detail_tab_summary">Match Info</string>
+    <string name="detail_tab_squads">Details</string>
+    <string name="col_batter">Batter</string>
+    <string name="col_runs">R</string>
+    <string name="col_balls">B</string>
+    <string name="col_fours">4s</string>
+    <string name="col_sixes">6s</string>
+    <string name="col_sr">SR</string>
+    <string name="col_bowler">Bowler</string>
+    <string name="col_overs">O</string>
+    <string name="col_maidens">M</string>
+    <string name="col_wickets">W</string>
+    <string name="col_eco">ECO</string>
+    <string name="label_extras">Extras</string>
+    <string name="label_total">Total</string>
+    <string name="label_fow">Fall of Wickets</string>
+    <string name="label_venue">Venue</string>
+    <string name="label_date_time">Date &amp; Time</string>
+    <string name="label_format">Format</string>
+    <string name="label_toss">Toss</string>
+    <string name="label_result">Result</string>
+    <string name="label_series">Series</string>
+    <string name="label_source">Data Source</string>
+    <string name="scorecard_unavailable_title">Detailed Scorecard Unavailable</string>
+    <string name="scorecard_unavailable_body">Ball-by-ball batting and bowling tables require either an active innings in CricketData.org or the match to begin. Tap Refresh to check again.</string>
+    <string name="label_key_performers">Top Performers</string>
+    <string name="label_run_rate">Run Rate</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Scoreboard Preferences</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_auto_refresh">Live Auto-Refresh</string>
+    <string name="refresh_off">Off</string>
+    <string name="refresh_30s">30s</string>
+    <string name="refresh_60s">60s</string>
+    <string name="settings_include_domestic">Include Sri Lanka Women, A &amp; U19</string>
+    <string name="settings_include_domestic_desc">Show all Sri Lanka national squads (Men, Women, A &amp; Under-19)</string>
+    <string name="settings_data_status">Live Feed Status</string>
+    <string name="settings_clear_cache">Clear Cached Matches</string>
+    <string name="settings_cache_cleared">Local match cache cleared</string>
+
+    <!-- Sri Lanka 3-Format Squads -->
+    <string name="squads_title">Sri Lanka Squads</string>
+    <string name="squads_subtitle">Latest 2026 Test, ODI &amp; T20I national squads</string>
+    <string name="squads_players_label">Players</string>
+    <string name="squads_captain_label">Captain</string>
+    <string name="squads_vice_captain_label">Vice-Captain</string>
+    <string name="squads_search_hint">Search Sri Lanka players or style…</string>
+    <string name="squads_no_results">No players match your filter</string>
+    <string name="squads_batting_style">Batting Style</string>
+    <string name="squads_bowling_style">Bowling Style</string>
+    <string name="squads_selected_formats">Selected Formats</string>
+
+    <!-- Match-Day Dream XI -->
+    <string name="dream_xi_title">Match-Day Dream XI</string>
+    <string name="dream_xi_match_day_badge">MATCH DAY LINEUP</string>
+    <string name="dream_xi_banner_eyebrow">DREAM XI BUILDER</string>
+    <string name="dream_xi_banner_title">Pick Your Sri Lanka Dream XI</string>
+    <string name="dream_xi_banner_subtitle">Select 11 from the 2026 squad, set C &amp; VC, and preview on pitch</string>
+    <string name="dream_xi_pick_cta">Pick XI</string>
+    <string name="dream_xi_build_format_cta">Build %1$s Dream XI</string>
+    <string name="dream_xi_match_detail_cta">Pick Match-Day Sri Lanka Dream XI</string>
+    <string name="dream_xi_selected_count">Selected: %1$d / 11</string>
+    <string name="dream_xi_auto_pick">Auto-Pick</string>
+    <string name="dream_xi_clear">Clear Dream XI</string>
+    <string name="dream_xi_tab_pick">Pick Squad</string>
+    <string name="dream_xi_tab_pitch">Pitch View</string>
+    <string name="dream_xi_share">Share Dream XI</string>
+    <string name="dream_xi_share_chooser">Share Sri Lanka Dream XI</string>
+    <string name="dream_xi_edit_xi">Edit XI</string>
+    <string name="dream_xi_pitch_empty_title">No Players Selected Yet</string>
+    <string name="dream_xi_pitch_empty_body">Switch to Pick Squad or tap Auto-Pick to arrange your Sri Lanka Playing XI on the pitch.</string>
+
+    <!-- ICC Team Rankings -->
+    <string name="rankings_title">Team Rankings</string>
+    <string name="rankings_subtitle">Official ICC T20I, ODI &amp; Test standings</string>
+    <string name="rankings_top_10">TOP 10</string>
+    <string name="col_rank_pos">Pos</string>
+    <string name="col_rank_team">Team</string>
+    <string name="col_rank_matches">M</string>
+    <string name="col_rank_points">Pts</string>
+    <string name="col_rank_rating">Rating</string>
+</resources>
